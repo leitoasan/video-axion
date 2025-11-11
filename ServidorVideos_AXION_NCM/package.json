@@ -1,0 +1,13 @@
+{
+  "name": "servidor-videos",
+  "version": "1.0.0",
+  "description": "Servidor web gratuito para alojar y reproducir videos en línea",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
